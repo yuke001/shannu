@@ -1,0 +1,42 @@
+.surprise-main { width: min(900px, calc(100% - 36px)); margin: 0 auto; flex: 1; display: flex; flex-direction: column; align-items: center; padding: 35px 0 48px; }
+.surprise-intro { text-align: center; }
+.surprise-intro h1 { font-size: clamp(45px, 6vw, 65px); }
+.envelope-scene { min-height: 360px; width: 100%; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; margin-top: 28px; }
+.envelope-button { border: 0; background: transparent; cursor: pointer; padding: 12px 24px 0; display: flex; flex-direction: column; align-items: center; color: inherit; -webkit-tap-highlight-color: transparent; }
+.envelope-button:focus-visible { outline: 2px solid var(--rose); outline-offset: 8px; border-radius: 8px; }
+.envelope { position: relative; display: block; width: 210px; height: 145px; filter: drop-shadow(0 18px 18px #8c69751b); transition: transform .45s ease; }
+.envelope-button:hover .envelope { transform: translateY(-5px) rotate(-1deg); }
+.envelope-shadow { position: absolute; width: 205px; height: 20px; background: #9b798322; filter: blur(13px); border-radius: 50%; bottom: -8px; }
+.envelope-back { position: absolute; inset: 0; background: #e8d6d9; border: 1px solid #d8bec5; border-radius: 4px; }
+.letter { position: absolute; width: 174px; height: 120px; left: 18px; top: 5px; background: #fffdf9; border: 1px solid #eee5df; display: flex; flex-direction: column; align-items: center; justify-content: center; transition: transform .8s cubic-bezier(.2,.8,.2,1), top .8s; }
+.letter-kicker { font-size: 7px; letter-spacing: 1.7px; color: #b49a9f; }
+.letter-flower { color: var(--rose); font-size: 23px; margin-top: 7px; }
+.envelope-front { position: absolute; inset: 0; background: #e5cdd2; clip-path: polygon(0 100%, 0 0, 50% 58%, 100% 0, 100% 100%); border-radius: 0 0 4px 4px; }
+.envelope-flap { position: absolute; top: 0; left: 0; width: 100%; height: 75%; background: #efdde0; clip-path: polygon(0 0, 100% 0, 50% 75%); transform-origin: top; transition: transform .7s ease; }
+.wax-seal { position: absolute; z-index: 3; left: calc(50% - 15px); top: 56px; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; color: #fff8f3; background: #bd8c98; box-shadow: 0 2px 7px #8f657433; font-size: 14px; transition: opacity .3s, transform .4s; }
+.envelope-label { margin-top: 27px; font-size: 9px; letter-spacing: 2px; color: #a68c94; transition: opacity .3s; }
+.envelope-button.opened { pointer-events: none; }
+.envelope-button.opened .envelope-flap { transform: rotateX(180deg); }
+.envelope-button.opened .wax-seal { opacity: 0; transform: scale(.4); }
+.envelope-button.opened .letter { top: -82px; transform: translateY(-4px); }
+.envelope-button.opened .envelope-label { opacity: 0; }
+.envelope-button.opened .envelope { transform: translateY(55px); }
+.reveal-message { position: relative; z-index: 4; width: min(470px, calc(100% - 24px)); margin-top: 2px; padding: 30px 25px 25px; text-align: center; background: #fffaf7eF; border: 1px solid #eadde0; box-shadow: 0 20px 60px #94717b18; animation: message-arrive .9s cubic-bezier(.2,.8,.2,1) both; }
+.reveal-message[hidden] { display: none; }
+.message-kicker { color: #b0929a; font-size: 8px; letter-spacing: 2px; margin: 0 0 15px; }
+.reveal-message h2 { font: 400 clamp(25px, 4vw, 34px)/1.25 var(--serif); color: #65535a; margin: 0 0 16px; }
+.message-body { max-width: 350px; margin: 0 auto; font: 14px/1.9 var(--serif); color: #927c83; white-space: pre-line; }
+.message-endmark { display: block; margin-top: 21px; font: italic 13px var(--serif); color: #b08c96; }
+@keyframes message-arrive { from { opacity: 0; transform: translateY(18px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+.scene-sparkle { position: absolute; color: #c5a77f; opacity: .75; }
+.sparkle-one { left: calc(50% - 160px); top: 44px; font-size: 22px; }
+.sparkle-two { right: calc(50% - 165px); top: 100px; font-size: 16px; }
+.page-footnote { font: italic 13px var(--serif); color: #ad969d; margin: 15px 0 0; text-align: center; }
+@media (max-width: 600px) {
+  .surprise-main { padding-top: 39px; }
+  .surprise-intro h1 { font-size: clamp(43px, 11vw, 56px); }
+  .envelope-scene { margin-top: 38px; min-height: 360px; }
+  .sparkle-one { left: calc(50% - 135px); }
+  .sparkle-two { right: calc(50% - 140px); }
+  .reveal-message { padding: 26px 18px 22px; }
+}
