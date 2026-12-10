@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8eff0">
+  <meta name="description" content="There's a little more to the surprise.">
+  <title>A Little More — A Little Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/surprise.css">
+  <script src="js/surprise.js" defer></script>
+</head>
+<body class="surprise-page">
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="A Little Surprise home">a little <span>surprise</span></a>
+    <nav aria-label="Main navigation">
+      <a class="nav-link" href="index.html">The beginning</a>
+      <a class="nav-link active" href="surprise.html" aria-current="page">A little more <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main class="surprise-main">
+    <section class="surprise-intro reveal">
+      <p class="eyebrow"><span class="eyebrow-line"></span> JUST BETWEEN YOU AND THIS LITTLE PAGE <span class="eyebrow-line"></span></p>
+      <h1>Wait... there's<br><em>a little more.</em></h1>
+      <p class="intro-copy">Some things are worth opening slowly.</p>
+    </section>
+
+    <section class="envelope-scene reveal" aria-label="Interactive sealed envelope">
+      <div class="scene-sparkle sparkle-one" aria-hidden="true">✧</div>
+      <div class="scene-sparkle sparkle-two" aria-hidden="true">✳</div>
+      <button class="envelope-button" id="open-envelope" type="button" aria-expanded="false" aria-controls="surprise-message">
+        <span class="envelope-shadow"></span>
+        <span class="envelope">
+          <span class="envelope-back"></span>
+          <span class="letter">
+            <span class="letter-kicker">A NOTE FOR YOU</span>
+            <span class="letter-flower">✿</span>
+          </span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal">✳</span>
+        </span>
+        <span class="envelope-label" id="envelope-label">TAP TO OPEN</span>
+      </button>
+      <div class="reveal-message" id="surprise-message" aria-live="polite" hidden>
+        <p class="message-kicker">A LITTLE THOUGHT</p>
+        <h2>For someone who makes<br><em>ordinary days brighter.</em></h2>
+        <p class="message-body" id="personal-message">[Your personal message goes here.]</p>
+        <span class="message-endmark">with a little warmth&nbsp; ✧</span>
+      </div>
+    </section>
+
+    <p class="page-footnote" id="page-footnote">No rush. The best little things are worth a moment.</p>
+  </main>
+
+  <footer class="site-footer">
+    <span>Made with a little thought <span class="footer-sparkle">✧</span></span>
+    <a class="footer-right footer-link" href="index.html">BACK TO THE BEGINNING ↗</a>
+  </footer>
+</body>
+</html>
