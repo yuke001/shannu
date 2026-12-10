@@ -1,0 +1,1 @@
+Place optional photographs or decorative image assets in this folder.
